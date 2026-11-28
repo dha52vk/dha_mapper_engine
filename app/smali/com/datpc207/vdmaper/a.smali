@@ -6824,10 +6824,10 @@
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 4
-    iget-boolean p0, p0, Lcom/datpc207/vdmaper/a;->j:Z
+    iget-boolean v0, p0, Lcom/datpc207/vdmaper/a;->j:Z
 
     .line 6
-    if-nez p0, :cond_0
+    if-nez v0, :cond_0
 
     .line 8
     const-string p0, "ERROR: unauthorized"
@@ -6837,6 +6837,38 @@
 
     .line 11
     :cond_0
+    const-string v0, "__dha_hotplug_restart__"
+
+    invoke-virtual {v0, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_run_cmd
+
+    iget-boolean v0, p0, Lcom/datpc207/vdmaper/a;->i:Z
+
+    if-eqz v0, :cond_hp_inactive
+
+    iget-object v0, p0, Lcom/datpc207/vdmaper/a;->b:Landroid/os/Handler;
+
+    iget-object v1, p0, Lcom/datpc207/vdmaper/a;->c:Lqv;
+
+    invoke-virtual {v0, v1}, Landroid/os/Handler;->removeCallbacks(Ljava/lang/Runnable;)V
+
+    const-wide/16 v2, 0xfa
+
+    invoke-virtual {v0, v1, v2, v3}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
+
+    const-string v0, "OK:hotplug_scheduled"
+
+    return-object v0
+
+    :cond_hp_inactive
+    const-string v0, "OK:inactive"
+
+    return-object v0
+
+    :cond_run_cmd
     :try_start_0
     invoke-static {}, Ljava/lang/Runtime;->getRuntime()Ljava/lang/Runtime;
 

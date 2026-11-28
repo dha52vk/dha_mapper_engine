@@ -12167,6 +12167,8 @@
     .line 3
     invoke-super {v0}, Landroid/app/Service;->onCreate()V
 
+    invoke-static {v0}, Lcom/datpc207/vdmaper/HotPlugHelper;->register(Landroid/content/Context;)V
+
     .line 6
     sget-object v1, Llz;->a:Landroid/os/Handler;
 
@@ -13300,6 +13302,8 @@
     invoke-static {p0}, Lti;->i0(Lcom/datpc207/vdmaper/FloatingOverlayService;)V
 
     .line 104
+    invoke-static {p0}, Lcom/datpc207/vdmaper/HotPlugHelper;->unregister(Landroid/content/Context;)V
+
     invoke-super {p0}, Landroid/app/Service;->onDestroy()V
 
     .line 107
