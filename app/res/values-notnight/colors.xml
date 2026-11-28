@@ -1,19 +1,19 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="vdm_bg">#fff5f6f8</color>
-    <color name="vdm_border">#ff747982</color>
-    <color name="vdm_circle">#ff727780</color>
-    <color name="vdm_danger">#ffd32f2f</color>
-    <color name="vdm_divider">#26000000</color>
-    <color name="vdm_field">#ffeceef2</color>
-    <color name="vdm_off">#ff9aa0a8</color>
-    <color name="vdm_ok">#ff4f8500</color>
-    <color name="vdm_ring">#66000000</color>
-    <color name="vdm_scroll_thumb">#ff858b94</color>
-    <color name="vdm_scroll_track">#ffd9dce2</color>
-    <color name="vdm_stroke">#ffd9dce2</color>
+    <color name="vdm_bg">#fff0f4fa</color>
+    <color name="vdm_border">#ff0077e6</color>
+    <color name="vdm_circle">#ff5b6b88</color>
+    <color name="vdm_danger">#ffe62247</color>
+    <color name="vdm_divider">#260077e6</color>
+    <color name="vdm_field">#ffe4eaf4</color>
+    <color name="vdm_off">#ff8b97ad</color>
+    <color name="vdm_ok">#ff00b86b</color>
+    <color name="vdm_ring">#660077e6</color>
+    <color name="vdm_scroll_thumb">#ff0077e6</color>
+    <color name="vdm_scroll_track">#ffd4deee</color>
+    <color name="vdm_stroke">#ffc8d4e8</color>
     <color name="vdm_surface">#ffffffff</color>
-    <color name="vdm_text">#ff17191c</color>
-    <color name="vdm_text_dim">#ff686d75</color>
-    <color name="vdm_warn">#ffe37800</color>
+    <color name="vdm_text">#ff0f172a</color>
+    <color name="vdm_text_dim">#ff5b6780</color>
+    <color name="vdm_warn">#fff59e0b</color>
 </resources>

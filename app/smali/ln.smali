@@ -240,7 +240,7 @@
     new-instance v0, Ljava/lang/StringBuilder;
 
     .line 135
-    const-string v1, "K7XD_"
+    const-string v1, "DHA_"
 
     .line 137
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V

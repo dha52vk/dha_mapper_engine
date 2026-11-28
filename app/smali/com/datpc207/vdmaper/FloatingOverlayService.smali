@@ -12308,7 +12308,7 @@
     new-instance v4, Landroid/app/NotificationChannel;
 
     .line 105
-    const-string v5, "K7XD Engine"
+    const-string v5, "DHA Mapper"
 
     .line 107
     const-string v6, "vdmaper_overlay"
@@ -12395,7 +12395,7 @@
     iput v12, v10, Landroid/app/Notification;->icon:I
 
     .line 168
-    const-string v12, "K7XD Mapper Engine"
+    const-string v12, "DHA Mapper"
 
     .line 170
     invoke-virtual {v12}, Ljava/lang/String;->length()I
@@ -12417,7 +12417,7 @@
 
     .line 182
     :cond_3
-    const-string v13, "K7XD ENGINE IS RUNNING"
+    const-string v13, "DHA MAPPER IS RUNNING"
 
     .line 184
     invoke-virtual {v13}, Ljava/lang/String;->length()I
